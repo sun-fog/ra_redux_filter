@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+
+body {
+  font-family: sans-serif;
+  margin: 24px;
+}
+
+.app { max-width: 720px; }
+
+.form { border: 1px solid transparent; padding: 4px; }
+.form.editing { border: 1px solid #999; }
+
+.editing-banner { margin-bottom: 6px; color: #333; }
+
+.form-row { display: flex; gap: 8px; }
+.form-row input { flex: 1; padding: 6px; }
+
+.error { color: #c00; font-size: 14px; margin-top: 4px; }
+
+.search { display: flex; gap: 8px; margin: 16px 0; }
+.search input { flex: 1; padding: 8px; }
+
+ul { padding-left: 24px; }
+li { margin-bottom: 8px; }
+li button { margin-left: 4px; }
+
+mark { background: #ffe58f; }
